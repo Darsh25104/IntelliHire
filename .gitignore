@@ -1,0 +1,66 @@
+# IntelliHire — root .gitignore (covers client/ and server/)
+
+# -------------------------------------------------
+# Dependencies
+# -------------------------------------------------
+node_modules/
+**/node_modules/
+
+
+# -------------------------------------------------
+# Build / output directories
+# -------------------------------------------------
+dist/
+dist-ssr/
+build/
+.next/
+out/
+*.zip
+
+# -------------------------------------------------
+# Environment files — NEVER commit real secrets
+# -------------------------------------------------
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+.env.*.local
+
+# Commit a template instead
+# server/.env.example  (safe to commit — no real keys)
+
+# -------------------------------------------------
+# Logs
+# -------------------------------------------------
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# -------------------------------------------------
+# OS
+# -------------------------------------------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# -------------------------------------------------
+# IDEs / editors
+# -------------------------------------------------
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# -------------------------------------------------
+# Misc
+# -------------------------------------------------
+*.local
+coverage/
+.nyc_output/
+.turbo/
